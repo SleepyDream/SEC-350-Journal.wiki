@@ -6,4 +6,5 @@
 * THIS WILL HAVE YOUR PASSWORD IN PLAINTEXT ON THE TERMINAL, USE `clear` TO WIPE THE SCREEN
 * For creating a ssh key pair, use `ssh-keygen` and use the default options. From there, use `ssh-copy-id -i /home/<user>/.ssh/<key_name> <ssh_user>@<ssh_IP>` to send the key to the machine you want to use key authentication with
 * To allow authpriv messages to be sent to the log server, add `authpriv.* @<log_server_IP>` to the config file on the client
-* The new file
+* The new [syslog config](https://github.com/SleepyDream/SEC-350-Journal/blob/main/03-sec350.conf) dynamically creates new directories based on the host of the logs and then creates new log files for each day and program.
+* Chrome Remote Desktop is unreliable and should not be trusted
