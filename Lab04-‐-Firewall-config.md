@@ -2,4 +2,11 @@
 * Example: `set firewall ipv4 name {firewall_name} rule 1 action accept`
 * MAKE SURE TO DOUBLE CHECK THE IPs ON THE NETWORK DIAGRAM, IT LISTED MGMT01 AS 172.16.150.5 WHEN IT WAS 172.16.150.10 AND CAUSED PROBLEMS WITH FIREWALL RULES AND PINGING INTO THE VOID
 * For RIP routing, specify the interface to listen to and the network to advertise on both routers
-* 
+* To create firewalls and zones for each network, first create the zones and then assign the respective interface for each of the networks
+* `set firewall zone WAN`
+* `set firewall zone DMZ`
+* `set firewall zone LAN`
+* `set firewall zone WAN member interface eth0`
+* `set firewall zone DMZ member interface eth1`
+* `set firewall zone LAN member interface eth2`
+* From there, 
