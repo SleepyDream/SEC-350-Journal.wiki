@@ -1,3 +1,5 @@
 * CHANGE FROM OLDER VERSIONS OF VYOS: `set firewall` now requires specifying IPv4 or IPv6 when setting firewall rules.
 * Example: `set firewall ipv4 name {firewall_name} rule 1 action accept`
+* MAKE SURE TO DOUBLE CHECK THE IPs ON THE NETWORK DIAGRAM, IT LISTED MGMT01 AS 172.16.150.5 WHEN IT WAS 172.16.150.10 AND CAUSED PROBLEMS WITH FIREWALL RULES AND PINGING INTO THE VOID
+* For RIP routing, specify the interface to listen to and the network to advertise on both routers
 * 
