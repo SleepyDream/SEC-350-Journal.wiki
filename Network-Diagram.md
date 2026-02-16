@@ -1,1 +1,1 @@
-<img width="639" height="531" alt="SEC-350 Network Diagram drawio(1)" src="https://github.com/user-attachments/assets/5090cead-f785-462d-8286-88cc756d5721" />
+<img width="639" height="531" alt="SEC-350 Network Diagram drawio" src="https://github.com/user-attachments/assets/2259918f-fe09-4085-9b4c-5215cf4e3e4d" />
