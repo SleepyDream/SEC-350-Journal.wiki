@@ -6,3 +6,5 @@
 * Make sure `/home/[rw_user]/.ssh` actually exists, otherwise it will error
 * Afterwards, run `sudo passwd -d [jump_user]` to remove the password
 * Now when using ssh from rw01 to jump, use `ssh -i ~/keys/[key_name] [jump_user]@10.0.17.122` to log in (Trying to do it without the key will not work)
+* Added [Jump's Netplan config](https://github.com/SleepyDream/SEC-350-Journal/blob/main/Jump_Netplan.yaml) to the repository
+* To send the Wazuh agent config to Jump, split the provided command from Wazuh into the curl for the .deb file and the actual installation command. Run the curl section on MGMT01. Use `sudo scp [path_to_file] [jump_admin_user]@172.16.50.4:[path_to_directory_where_file_will_go]` to send the .deb file over. SSH into Jump and run the second half of the command while in the directory you put the .deb file
