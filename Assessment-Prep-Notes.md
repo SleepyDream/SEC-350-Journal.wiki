@@ -17,3 +17,8 @@
 * Also make sure to replace nginx.conf in `/etc/nginx` with [this new config](https://github.com/SleepyDream/SEC-350-Journal/blob/main/nginx.conf).
 * Restart nginx and then the website should be live
 * MAKE SURE TO DO THIS BEFORE LOCKING DOWN THE FIREWALL, OTHERWISE IT WILL SUCK
+
+***
+
+* `ssh-keygen` works fine on windows, but there is no `ssh-copy-id`
+* Instead, there is this powershell one-liner: `type $env:USERPROFILE\.ssh\id_rsa.pub | ssh [user]@[ip] "cat >> .ssh/authorized_keys"`
