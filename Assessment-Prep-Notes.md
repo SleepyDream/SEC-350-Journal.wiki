@@ -5,4 +5,10 @@
 ***
 
 * For running a DHCP server on Ubuntu, install Kea with `sudo apt install isc-kea-dhcp4-server -y`
-* `/etc/kea` has an example config file, but I have made an example one that should be perfect for this assessment
+* `/etc/kea` has an example config file, but I have made an [example one](https://github.com/SleepyDream/SEC-350-Journal/blob/main/kea-dhcp4-sec-350.conf) that should be perfect for this assessment
+* Run `sudo chown _kea:root [config_file_name]` and `sudo systemctl restart isc-kea-dhcp4-server` to make sure Kea is using the new config
+* Look in `/var/lib/kea/kea-leases4.csv` or check wks01 to see if it has an IP
+
+***
+
+* 
