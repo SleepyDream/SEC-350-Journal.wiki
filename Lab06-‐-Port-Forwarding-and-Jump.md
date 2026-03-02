@@ -1,3 +1,4 @@
+* THERE IS A NAT RULE REDIRECTING ALL SSH TRAFFIC THROUGH FW01 TO JUMP, REMEMBER THAT TRYING TO SSH TO WEB01 FROM MGMT01 WILL CONNECT YOU TO JUMP
 * To handle the big issue of getting the SSH key to Jump from rw01, first start by creating a *name*-jump user with a temporary password
 * From there, configure fw01 to allow SSH from WAN to Jump (NAT rule and WAN-to-DMZ rule)
 * For the WAN-to-DMZ rule, set the destination address to 172.16.50.4 and port to 22. Set the protocol to tcp and the action to accept
