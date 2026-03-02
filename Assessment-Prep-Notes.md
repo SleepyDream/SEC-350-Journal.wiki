@@ -11,4 +11,7 @@
 
 ***
 
+* NGINX can work as a reverse proxy, web server, load balancer, and web cache, but we just want the web server
+* `sudo apt install nginx` to install it, and then `sudo systemctl start nginx` to start it, along with `sudo systemctl enable nginx` to start it on boot
+* Web content is still served from `/var/www/html`, so throw a dummy html file in there
 * 
